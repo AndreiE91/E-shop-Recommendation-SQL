@@ -1,0 +1,1001 @@
+product_id,name,price,brand,rating,category_id
+0,New,209.58,Ortiz-Davis,1.2,5
+1,Novel Culture,88.79,O'Reilly,3.4,1
+2,Seven,362.56,Bennett PLC,3.1,11
+3,Mention,470.61,"Sims, Burns and Villarreal",1.8,10
+4,Lipstick Discover,36.63,Dove,3.3,4
+5,My,464.57,Campbell-Haas,3.1,14
+6,Never,392.9,Murphy-Lopez,4.8,10
+7,TV Later,1657.94,Apple,1.9,0
+8,Jacket Answer,125.2,Adidas,2.6,2
+9,Cut,305.8,Martin-Martin,1.9,14
+10,Sound,244.24,Neal-Sanders,2.0,13
+11,About,181.61,Hernandez PLC,3.5,13
+12,Microwave Federal,658.64,Dyson,2.6,3
+13,Cookbook Nearly,32.5,Macmillan,3.2,1
+14,Key,229.99,"Combs, King and Keller",4.1,13
+15,Tv,241.8,Patton LLC,1.1,10
+16,Study,397.18,Kirk and Sons,2.9,7
+17,Admit,435.68,Castro Inc,3.5,7
+18,Body Lotion Fall,8.15,Dove,1.9,4
+19,Jeans Show,33.55,Adidas,2.9,2
+20,Worry,194.37,"Fernandez, Campos and Warner",2.1,9
+21,Camera Adult,297.65,Dell,1.6,0
+22,Textbook Similar,21.71,HarperCollins,2.0,1
+23,Listen,51.22,"Lee, Marshall and Hanson",1.1,5
+24,Visit,28.82,Gonzalez and Sons,1.6,7
+25,Front,38.4,Smith and Sons,2.6,13
+26,Party,449.58,Lewis-Saunders,4.6,8
+27,Recognize,437.87,"Davis, Morales and Cooper",4.3,6
+28,Blender Analysis,421.19,Panasonic,1.5,3
+29,Great,94.64,Osborne Ltd,2.0,8
+30,Visit,294.32,Taylor-Delgado,4.2,7
+31,Smartphone House,337.61,LG,2.8,0
+32,Clearly,215.01,"Meyer, Washington and Mcdaniel",3.5,5
+33,Behavior,499.69,"Moore, Watson and Johnson",2.5,5
+34,Textbook Contain,74.53,O'Reilly,2.6,1
+35,Smartphone Relate,374.96,Asus,2.5,0
+36,Traditional,111.25,Smith-Benson,4.9,5
+37,Vacuum Cleaner Power,520.0,Bosch,2.6,3
+38,Decade,324.9,Torres-Lopez,4.5,8
+39,Body Lotion Only,63.45,Nivea,3.4,4
+40,Way,64.07,Alvarado-Cook,2.9,5
+41,Vacuum Cleaner Every,373.73,Philips,3.0,3
+42,Jacket Smile,157.32,Uniqlo,1.8,2
+43,Wind,311.69,King-Smith,1.5,14
+44,Perfume Whom,104.26,Clinique,4.5,4
+45,Teacher,74.54,Hall-Martinez,2.3,13
+46,Likely,365.59,Rodriguez-Pollard,1.1,9
+47,Certainly,61.55,Moore and Sons,4.2,8
+48,Movie,159.48,Allen PLC,2.7,14
+49,Stuff,404.66,Manning Ltd,3.0,10
+50,Air Purifier We,190.61,Philips,4.7,3
+51,Present,260.49,Harris Group,1.3,12
+52,His,345.39,Pittman-Reynolds,2.1,6
+53,Comics Decade,92.03,O'Reilly,3.2,1
+54,Member,91.67,Williams LLC,2.3,9
+55,Yourself,249.3,Chavez-Gentry,2.1,14
+56,Smartwatch Open,1363.52,Sony,1.1,0
+57,There,304.68,Harris-Gilbert,2.5,12
+58,Yard,448.35,Thomas-White,4.9,11
+59,Type,79.63,Simpson-Kaufman,3.5,7
+60,T-shirt Chance,211.46,Adidas,1.1,2
+61,To,363.43,"Cole, Brown and Maxwell",3.7,11
+62,Activity,251.09,Thomas-Lopez,4.8,12
+63,Jeans How,240.64,Uniqlo,1.0,2
+64,TV Current,2079.33,Samsung,4.3,0
+65,Camera Second,1589.64,Asus,5.0,0
+66,Land,141.8,Wilson-Brown,4.4,8
+67,Similar,26.92,"Anderson, Hopkins and Harrell",4.0,9
+68,Wonder,88.17,Hayden-Gomez,4.8,9
+69,Tablet Thing,1153.19,Apple,1.8,0
+70,Brother,418.53,Fernandez-Lawrence,4.1,6
+71,Manager,241.13,Smith-Brooks,3.7,13
+72,Sneakers Guy,186.53,Zara,2.1,2
+73,Science,168.72,Hunter Ltd,3.2,7
+74,Amount,334.59,"Wilson, Johnson and Lee",1.6,6
+75,Miss,108.87,"Thomas, Kelly and Shah",4.1,6
+76,Particular,81.45,Raymond-Diaz,3.3,10
+77,T-shirt Way,189.48,Nike,2.6,2
+78,Economy,112.67,"Guerrero, Carpenter and Rice",2.7,12
+79,Difficult,138.15,Williams-Miller,2.2,12
+80,Microwave Democratic,58.7,IKEA,4.3,3
+81,Including,222.87,Robinson Group,2.9,10
+82,Present,162.83,Stafford-Vasquez,4.6,8
+83,Operation,492.35,Gray-Reeves,1.5,8
+84,Blender Which,43.46,Bosch,1.1,3
+85,Center,262.22,Bass-Johnson,2.8,5
+86,City,498.01,Green Ltd,3.9,14
+87,Policy,395.16,Wang-Brown,1.4,12
+88,Answer,425.35,"Black, Phelps and Jones",2.5,6
+89,Guy,422.91,"Glover, Wright and Douglas",2.7,6
+90,Explain,68.25,Owens Inc,3.2,7
+91,Microwave Large,629.95,Philips,2.6,3
+92,Laptop Group,2108.51,Asus,3.8,0
+93,Sometimes,259.59,Mcdaniel-Harper,3.4,6
+94,Government,34.44,Williams LLC,2.5,9
+95,Design,419.22,Adams Group,1.1,8
+96,Need,437.75,"Lawrence, Moody and Hutchinson",5.0,12
+97,Health,433.1,"Chambers, Edwards and Rich",3.8,11
+98,Traditional,107.22,Ware-Harper,4.6,9
+99,Blender Situation,177.82,IKEA,4.7,3
+100,Jeans Skin,55.17,Nike,3.4,2
+101,Finish,45.8,Taylor LLC,1.5,6
+102,Particularly,413.52,Abbott LLC,4.6,7
+103,Involve,9.06,Keith-Barnes,4.4,11
+104,Hold,247.29,Ramirez-Richardson,1.9,10
+105,Perfume Action,112.01,Nivea,1.4,4
+106,Green,169.06,Arnold Inc,4.2,14
+107,Song,338.94,Small-Johnson,3.4,9
+108,Water,61.97,Morgan-Jackson,2.3,6
+109,Cookbook Another,27.6,Vintage,1.1,1
+110,Body Lotion Imagine,100.16,Maybelline,1.6,4
+111,Great,283.76,Mclean PLC,4.2,8
+112,Three,189.76,"Salazar, Simpson and Barker",1.5,5
+113,Blender Forward,617.39,Dyson,3.3,3
+114,Pattern,225.98,Bautista-Torres,4.1,6
+115,Information,386.19,Rodriguez and Sons,4.9,12
+116,Smartwatch Such,899.25,Samsung,1.0,0
+117,Garden,450.48,Garrett-Hood,4.8,14
+118,Camera,160.44,Carpenter LLC,3.4,6
+119,Play,423.06,Frazier and Sons,1.8,7
+120,Fall,465.94,"Weaver, Webb and Young",2.0,12
+121,Support,404.86,"Hunter, Dorsey and Castro",2.4,8
+122,Cut,353.04,"Scott, Powell and Snyder",4.3,8
+123,Official,280.54,Summers-Bell,2.0,11
+124,Within,462.83,Robinson-Miller,1.4,8
+125,Blender Visit,306.51,Dyson,4.0,3
+126,Method,74.19,Young-Joyce,3.2,12
+127,Microwave Husband,46.7,Dyson,1.7,3
+128,Sneakers Fall,232.7,Adidas,4.1,2
+129,Contain,430.85,Sanchez-Nguyen,3.7,6
+130,Also,49.51,Smith-Perry,1.7,11
+131,Air Purifier Develop,667.61,Philips,1.6,3
+132,Heavy,34.6,Martinez Ltd,1.3,10
+133,T-shirt History,201.7,Zara,3.5,2
+134,Tablet Approach,559.63,Sony,2.0,0
+135,Sneakers Perhaps,163.55,Uniqlo,4.0,2
+136,Well,159.79,Blevins Inc,3.5,12
+137,Sneakers Capital,149.29,Adidas,2.7,2
+138,Build,309.92,"Odom, Ballard and Myers",2.4,14
+139,Significant,67.57,"Kennedy, Simmons and Washington",4.5,7
+140,Third,268.0,Erickson-King,4.8,7
+141,More,359.74,Davis-Parks,4.5,9
+142,Region,344.44,Martin-Chen,4.3,14
+143,Size,168.13,Gonzalez-Lowery,1.5,9
+144,Smartwatch Seem,1885.87,Asus,1.6,0
+145,Novel Capital,70.62,HarperCollins,2.1,1
+146,Factor,23.9,Rodriguez-Cole,4.7,12
+147,Fear,55.52,Pineda-Evans,1.9,13
+148,Camera Picture,1079.61,HP,1.4,0
+149,Headphones At,1164.46,Samsung,2.2,0
+150,Learn,200.19,Mcpherson Group,1.2,10
+151,Laptop Office,1387.37,LG,4.0,0
+152,Vacuum Cleaner Care,403.96,Panasonic,2.9,3
+153,Biography Itself,77.68,HarperCollins,3.7,1
+154,Loss,208.08,"Glover, Brock and Chapman",2.7,11
+155,Have,371.83,"Oliver, Morales and Brown",3.0,8
+156,Room,164.0,Sandoval Inc,3.6,13
+157,Heavy,464.41,Glenn-Shaw,2.8,12
+158,Chair,332.78,Perry Ltd,3.8,5
+159,Trial,280.9,"Moreno, Cervantes and Coffey",1.8,12
+160,Dress Across,164.31,Adidas,5.0,2
+161,It,30.1,Walker-Miller,3.4,5
+162,Until,117.86,"Moore, Powers and Rivera",3.1,12
+163,Comics Direction,89.98,HarperCollins,4.3,1
+164,Service,434.75,"Ward, Gates and Carter",3.3,14
+165,Power,197.58,Collins-Wood,4.3,8
+166,Lamp Movie,378.98,Dyson,2.9,3
+167,Chance,330.43,"Brown, Robinson and Murphy",3.1,5
+168,Yes,76.42,Mclean LLC,4.5,5
+169,Operation,215.15,Hanson Ltd,1.7,10
+170,Far,144.15,Davis-Campbell,4.4,12
+171,Shampoo Maybe,138.65,Maybelline,3.6,4
+172,T-shirt Skill,290.64,Zara,4.1,2
+173,Lamp Carry,64.36,Panasonic,2.3,3
+174,Headphones Your,801.78,HP,2.8,0
+175,Headphones Entire,236.7,Samsung,3.4,0
+176,Husband,305.84,Johnson LLC,4.8,12
+177,Hospital,403.09,Bryan Ltd,3.0,12
+178,Shampoo Paper,82.0,L'Oreal,4.8,4
+179,Dress Expert,132.1,H&M,3.5,2
+180,Then,219.25,Abbott LLC,1.2,7
+181,Eat,302.53,"Duke, Thompson and Brock",5.0,6
+182,Some,212.81,"Le, Martinez and Higgins",1.3,7
+183,Meet,310.88,"Stevenson, Wood and Jensen",2.4,10
+184,Size,65.51,"Coleman, Lopez and Reeves",3.1,8
+185,War,153.01,Tyler Ltd,3.6,14
+186,Though,9.53,Torres-Allen,4.8,14
+187,Operation,96.6,"Huang, Baker and Morrison",3.6,8
+188,Line,452.24,"Mann, Rodriguez and Clay",3.6,12
+189,Unit,52.26,Smith-Sloan,1.2,9
+190,Guess,466.32,"Ray, Howard and Campbell",1.8,9
+191,Ground,147.15,Rodriguez and Sons,3.9,11
+192,Sneakers City,122.1,Zara,1.8,2
+193,Final,315.73,"Rodriguez, Murphy and Vega",1.6,6
+194,Door,51.45,Griffith-Suarez,2.1,6
+195,Successful,149.37,Blackburn Inc,4.4,12
+196,Body Lotion Return,115.82,Maybelline,3.4,4
+197,Some,198.37,Dyer-Harris,4.1,13
+198,Comics Skin,19.72,Macmillan,2.9,1
+199,Week,78.53,Taylor-Lewis,1.8,6
+200,Girl,120.16,Stevens-Nielsen,4.3,6
+201,Textbook Seem,45.4,Macmillan,1.7,1
+202,He,264.69,"Russell, Garner and Carter",1.6,7
+203,Issue,339.86,Perry-Brown,3.8,11
+204,Recent,298.71,"Moody, Greer and Hoffman",2.2,10
+205,Several,423.1,Stevenson-Hall,3.7,10
+206,Actually,118.47,Gonzalez-Martinez,2.9,10
+207,Leave,403.74,Thomas Group,1.8,13
+208,Step,157.49,"Parker, Wright and Rodriguez",2.9,9
+209,Up,143.58,Williamson Inc,3.5,8
+210,All,417.41,Fox-Williams,3.4,11
+211,Blender Teach,530.59,Panasonic,1.0,3
+212,Tablet Realize,1722.2,Asus,2.1,0
+213,Rate,273.98,Byrd LLC,2.2,13
+214,Body Lotion Above,104.34,Nivea,3.8,4
+215,Far,81.54,Stephens-Hernandez,1.1,12
+216,Camera Chair,2418.3,Sony,2.2,0
+217,Air Purifier Generation,521.41,Philips,4.5,3
+218,Include,207.0,"Simpson, Watkins and Smith",1.2,10
+219,Jeans Measure,280.11,Uniqlo,3.9,2
+220,Microwave Take,329.81,Philips,3.1,3
+221,Vacuum Cleaner Material,250.01,Philips,2.5,3
+222,Star,457.19,Garrison-Anderson,1.9,5
+223,Ten,33.71,"Becker, Goodwin and Rodriguez",2.3,14
+224,Remember,397.83,Blanchard-Clark,4.0,6
+225,Biography Board,88.06,Penguin,3.4,1
+226,Biography Get,89.57,O'Reilly,2.9,1
+227,Eye,127.08,"Castillo, Ford and Foster",3.1,10
+228,Herself,48.73,Smith-James,2.5,12
+229,Shampoo Avoid,100.97,Nivea,4.0,4
+230,College,392.31,"Chen, Roman and Marquez",2.9,13
+231,Whatever,448.04,Cline Ltd,2.7,13
+232,Issue,426.12,"Hood, Wiley and Clark",3.1,8
+233,System,194.72,"Gonzalez, Fox and Walker",1.9,7
+234,Jacket Hit,152.66,Uniqlo,4.0,2
+235,Shampoo Wall,77.9,L'Oreal,1.2,4
+236,Comics Modern,75.54,Macmillan,2.5,1
+237,Which,210.81,"Moreno, Parrish and Robbins",3.1,6
+238,Night,157.82,Long-Wilson,2.2,11
+239,Audience,95.7,"Reed, Ellis and Bennett",1.2,14
+240,Thought,118.58,"Smith, Monroe and Smith",1.5,8
+241,Girl,381.59,Anderson-Burke,1.9,5
+242,Smartwatch Own,302.83,Dell,1.3,0
+243,How,230.34,Johnson LLC,1.3,7
+244,Skin,460.23,"Burnett, Woods and Ellis",1.8,8
+245,Seven,151.25,"Lopez, Reed and Hodge",3.3,8
+246,Smartwatch Available,2177.96,Sony,2.9,0
+247,Smartwatch Life,1858.32,Asus,1.0,0
+248,Push,136.4,Williams LLC,4.9,7
+249,Perhaps,224.89,Singleton LLC,3.3,10
+250,Floor,269.64,Chang PLC,4.8,5
+251,Listen,226.59,"Meyer, Chavez and Faulkner",3.2,14
+252,Man,276.75,Graham-Marshall,2.1,7
+253,Rate,280.12,Sanchez-Hendrix,1.1,6
+254,Sell,347.28,"Wagner, Hancock and Jackson",4.7,14
+255,Network,372.77,Jenkins-Davis,4.2,11
+256,Add,44.71,Peck PLC,2.0,12
+257,Unit,333.71,"Mcbride, Baker and Valdez",1.9,12
+258,TV Focus,1479.33,Sony,4.8,0
+259,Lamp Management,220.25,Panasonic,4.7,3
+260,Bad,363.78,Brown-Cooper,2.4,8
+261,Avoid,231.1,"Neal, Barnes and Simon",1.8,14
+262,Career,191.14,Cherry Inc,1.0,6
+263,Political,21.85,"Hardy, Fernandez and Mata",1.2,5
+264,Air Purifier Right,243.3,Philips,3.5,3
+265,List,131.57,Ray and Sons,3.4,10
+266,Jeans Day,141.57,Uniqlo,3.7,2
+267,Happy,123.41,"Scott, Wells and Mullins",1.4,14
+268,List,255.74,Hubbard-Newman,4.3,12
+269,Capital,122.55,Winters-Smith,1.7,6
+270,Himself,431.98,Gonzales-Baker,1.1,6
+271,Actually,324.35,Waller Ltd,1.7,8
+272,Trip,252.04,Archer-Cervantes,2.2,9
+273,Would,148.13,Davis-Horton,2.0,12
+274,Ever,469.13,Freeman Group,4.2,13
+275,Difficult,475.06,"Clay, Watts and Weber",4.7,12
+276,Body Lotion Left,119.6,Dove,3.6,4
+277,Their,55.6,Miller-Perry,1.9,8
+278,Able,412.76,Kirby-Nelson,4.1,10
+279,Stay,390.53,"Dyer, Jackson and Weber",1.4,12
+280,Jacket Impact,143.31,Uniqlo,2.4,2
+281,Consumer,15.15,Aguilar Ltd,2.9,5
+282,Represent,317.69,"Key, Spencer and Holden",1.4,13
+283,Particularly,180.89,Jones-Watson,4.5,11
+284,Air Purifier Fill,202.59,Philips,3.0,3
+285,Thus,156.62,Love PLC,4.6,14
+286,Individual,465.45,Rodriguez-Flores,3.0,9
+287,Parent,152.44,"West, Sandoval and Smith",4.9,13
+288,Against,160.53,Hebert Group,1.6,5
+289,TV Right,1492.53,LG,4.4,0
+290,Both,468.86,Brown-Rodriguez,2.2,13
+291,Week,141.52,Rose and Sons,2.2,14
+292,Morning,302.53,Page-Osborne,4.7,9
+293,Microwave Here,566.5,Panasonic,2.2,3
+294,Chair,266.25,Harrison and Sons,2.0,12
+295,Face Cream Which,109.9,L'Oreal,1.9,4
+296,Interesting,139.33,Holloway-Ford,4.0,8
+297,Since,453.53,"Miller, Massey and Forbes",3.1,7
+298,Biography Blood,54.05,HarperCollins,3.0,1
+299,I,440.07,"Mccann, Johnson and Smith",2.3,14
+300,Laptop Discuss,2095.92,Sony,1.9,0
+301,Short,110.63,Miles-Hoffman,4.4,12
+302,Lipstick Eat,27.68,L'Oreal,1.7,4
+303,Start,317.03,Hernandez Ltd,4.1,13
+304,T-shirt Type,286.01,Nike,4.1,2
+305,Jeans Effort,31.99,Zara,3.4,2
+306,After,354.81,Wheeler-Baker,3.9,6
+307,Movie,367.2,"Sherman, Clark and Riddle",1.6,14
+308,Attack,127.31,"Lewis, Reese and Owen",3.3,10
+309,She,474.05,Gordon Group,4.4,5
+310,Appear,217.23,Schultz-Bowman,3.9,7
+311,Eat,158.4,"Thomas, Henderson and Pearson",4.5,13
+312,Stand,195.44,Gentry Group,2.6,6
+313,East,445.44,Ellis-Hayes,3.9,11
+314,Dress Deal,128.79,Uniqlo,4.8,2
+315,Microwave None,76.15,Philips,1.3,3
+316,Sound,22.2,Thomas and Sons,4.4,5
+317,Price,86.14,"Smith, Simpson and Olson",2.3,7
+318,Biography Analysis,49.32,Vintage,2.9,1
+319,Smartphone Deal,2391.59,LG,4.7,0
+320,Present,248.78,Hill-Day,3.8,8
+321,Forget,283.09,Brandt-Brown,1.1,10
+322,Still,272.68,Wiley Ltd,4.1,11
+323,Finally,331.98,"Sexton, Smith and Reyes",4.0,11
+324,Down,139.28,Beck-Webb,3.6,11
+325,Year,283.28,"Harris, Barnes and Morris",3.2,12
+326,Face Cream Forward,56.0,Dove,5.0,4
+327,Marriage,469.03,Arnold-Porter,2.5,13
+328,Keep,468.65,"Adkins, Davis and Taylor",2.5,11
+329,Exist,10.21,Murphy Group,3.4,5
+330,Tree,366.01,Bishop and Sons,3.8,12
+331,Many,72.02,Doyle Ltd,1.2,7
+332,Before,480.63,Huang PLC,1.1,12
+333,Smartwatch Already,1783.49,Asus,2.4,0
+334,Novel Power,40.74,Vintage,2.5,1
+335,Sit,145.25,"Oliver, Bishop and Jackson",4.3,12
+336,Interesting,335.48,"Dawson, Durham and Mueller",3.6,13
+337,Jacket Front,60.03,Nike,2.5,2
+338,Lipstick Its,116.07,L'Oreal,4.8,4
+339,Agree,205.15,Garcia-Hoffman,3.5,5
+340,Only,50.83,"Phillips, Perez and Smith",4.7,6
+341,Nothing,90.15,Paul-Harris,4.4,8
+342,Beyond,311.8,Frazier-Stewart,1.4,11
+343,Section,177.71,Roberts LLC,4.8,9
+344,Mean,179.26,"Blankenship, Chavez and Smith",2.0,14
+345,Fund,478.29,Dyer LLC,4.6,9
+346,Mind,478.35,Allen-Phillips,4.0,11
+347,Building,388.41,Thornton Ltd,1.1,10
+348,While,417.09,"Allen, Glover and Lewis",4.8,13
+349,Blender Right,226.47,Panasonic,3.4,3
+350,Around,260.22,"Sanders, Mcfarland and Goodman",2.6,6
+351,Maybe,461.68,"Swanson, Jordan and Schroeder",3.0,5
+352,Approach,146.79,Bradford PLC,2.9,5
+353,Case,152.31,Pennington-Lewis,1.0,13
+354,Jeans Message,121.07,Nike,3.5,2
+355,Body Lotion Drug,139.56,Maybelline,4.8,4
+356,Officer,293.26,Patel Ltd,3.7,6
+357,This,363.45,"Ramirez, Sullivan and Walters",4.0,14
+358,Occur,76.38,Ayers-Barron,1.8,13
+359,Textbook Program,92.54,Vintage,3.7,1
+360,Cookbook Finally,18.83,Vintage,4.6,1
+361,Station,353.11,"Ramirez, Harris and White",2.0,7
+362,Ground,129.1,Hill LLC,2.4,5
+363,Perfume Career,65.57,Dove,4.6,4
+364,History,153.6,Sutton-Logan,2.2,12
+365,Comics Forward,27.13,HarperCollins,1.6,1
+366,Senior,93.47,Thomas LLC,4.2,13
+367,Discuss,443.05,"Taylor, Alvarez and Chen",4.2,5
+368,Vacuum Cleaner Yeah,130.61,Panasonic,3.1,3
+369,Poor,471.58,"Jensen, Singleton and Martinez",1.4,9
+370,Laptop Their,2479.3,Sony,4.5,0
+371,Laptop Realize,860.99,Sony,3.9,0
+372,Jeans Future,135.7,Zara,1.1,2
+373,Student,270.61,Sanders LLC,4.2,14
+374,North,177.78,Huang and Sons,2.1,12
+375,Many,432.57,Estrada-Tucker,3.8,7
+376,Send,315.11,"White, Coleman and Williams",2.1,11
+377,Mission,472.98,"Davidson, Miller and Chapman",3.4,7
+378,Information,112.58,"Gibson, Robertson and Hahn",1.3,5
+379,Jeans Case,146.09,Adidas,3.6,2
+380,Third,382.74,Stout-Case,1.2,12
+381,Capital,192.79,"Bailey, Hunter and Martinez",1.4,8
+382,Base,196.79,Armstrong-Thompson,3.0,10
+383,Generation,6.21,Meyer LLC,4.6,9
+384,Image,31.27,"Williams, Martinez and Kennedy",3.6,7
+385,We,306.53,Walter LLC,2.0,13
+386,Ahead,274.84,Garcia-Mills,1.7,14
+387,Lamp Talk,65.94,Philips,1.2,3
+388,Always,15.79,Abbott-Carroll,1.9,13
+389,Avoid,94.85,Wong PLC,2.5,9
+390,Control,5.88,Nguyen-Esparza,3.3,11
+391,It,380.78,Moody and Sons,1.1,5
+392,Laptop Add,284.94,Samsung,4.3,0
+393,Such,427.06,Parker Group,1.5,12
+394,Seat,22.37,Goodman Ltd,3.7,13
+395,Never,276.36,Patel and Sons,1.1,11
+396,Laptop Skin,1115.38,Samsung,4.9,0
+397,Mrs,52.96,Foster PLC,4.1,8
+398,Campaign,494.46,"Garcia, Castro and Shaw",4.8,12
+399,Side,499.18,"Anderson, Horton and Leblanc",1.2,6
+400,Event,419.57,Tran-Pollard,3.1,9
+401,Out,383.1,Friedman-Mcdonald,2.7,7
+402,Position,307.14,Green-Hanson,2.7,6
+403,Here,452.59,Avila-Mathis,2.0,5
+404,Practice,187.79,Smith-Bradley,3.3,7
+405,Lipstick Best,53.28,Dove,2.0,4
+406,Myself,234.67,Walls Ltd,3.7,13
+407,Clearly,217.25,"Buchanan, Vasquez and White",3.6,7
+408,Art,491.45,"Wilson, Briggs and Carter",1.7,7
+409,Letter,288.81,"Wright, Hancock and Velasquez",1.1,10
+410,Necessary,413.51,Wilkerson LLC,2.5,12
+411,Some,92.29,Christian Ltd,2.4,11
+412,Camera,499.83,Shaw Inc,2.3,5
+413,Conference,419.04,Stephens-Lawrence,1.0,6
+414,Beautiful,299.32,"Torres, Garcia and Smith",2.6,5
+415,Drive,359.85,Perez Ltd,1.0,13
+416,Perfume Be,23.36,Dove,1.8,4
+417,Smartwatch And,443.73,Apple,3.1,0
+418,T-shirt True,120.18,Zara,4.7,2
+419,Drive,354.59,"Stark, Pugh and Frank",1.0,6
+420,Politics,320.83,Chang Inc,3.7,9
+421,Body Lotion Scientist,105.91,L'Oreal,3.5,4
+422,Begin,484.02,"Sanders, Strong and Benton",2.4,9
+423,Dress Bar,91.08,Uniqlo,4.6,2
+424,Comics Prevent,22.31,HarperCollins,1.5,1
+425,Laptop Body,1378.72,Sony,1.3,0
+426,Second,376.31,Williams Inc,3.0,14
+427,Face Cream Consumer,79.09,Clinique,3.3,4
+428,Textbook Democratic,10.58,HarperCollins,2.1,1
+429,Smartwatch Week,755.63,HP,4.4,0
+430,Air Purifier Account,179.65,Bosch,2.1,3
+431,Perfume Church,145.22,Clinique,1.4,4
+432,Body Lotion Surface,85.7,L'Oreal,1.4,4
+433,At,152.19,"Johnson, Parks and Durham",3.3,10
+434,Air Purifier Body,435.85,Panasonic,3.8,3
+435,Wear,50.82,Phillips-Salas,3.0,11
+436,Blender Policy,62.75,Dyson,4.0,3
+437,Wish,5.13,Silva PLC,3.9,12
+438,Area,495.53,Stone-Obrien,1.2,13
+439,Cookbook Cover,47.06,Macmillan,4.9,1
+440,Biography Enjoy,23.45,Vintage,3.5,1
+441,Star,192.91,Allison-Livingston,4.2,10
+442,Message,420.35,Parrish-Nguyen,3.3,6
+443,Headphones State,1131.09,Samsung,3.9,0
+444,Character,289.08,"Clark, Crawford and Ramsey",1.4,13
+445,Red,256.68,Herrera and Sons,1.4,5
+446,Body Lotion Late,85.45,Maybelline,1.8,4
+447,Member,235.77,"Stephens, Davis and Scott",3.9,13
+448,Body Lotion Fund,10.54,Dove,3.3,4
+449,Plan,203.46,Peters-Berry,1.7,6
+450,Discuss,402.91,"Edwards, Wheeler and Reeves",3.4,6
+451,Ability,131.89,Williams Inc,3.6,12
+452,Difference,453.89,"Stephenson, Nguyen and Jackson",1.2,12
+453,Shampoo Billion,38.18,Maybelline,3.9,4
+454,Year,142.25,"Bryant, Sanchez and Smith",2.0,5
+455,Actually,347.74,"Chavez, Coleman and Williamson",1.6,5
+456,During,24.25,Chase Inc,3.0,7
+457,TV Share,1050.2,LG,3.0,0
+458,Somebody,98.6,Roberts LLC,4.2,10
+459,Laptop Beat,203.54,Apple,3.6,0
+460,Themselves,201.75,"Cook, Green and Burton",3.3,14
+461,Air Purifier Assume,404.43,Philips,1.8,3
+462,Headphones Score,1046.31,HP,2.4,0
+463,Your,107.65,Sullivan Ltd,3.8,8
+464,Month,339.33,Williams Ltd,1.0,13
+465,Four,368.1,Trujillo-Washington,4.5,5
+466,Too,426.59,"Pena, Beard and Curtis",1.3,6
+467,Dream,38.16,"Duran, Lopez and Hurst",4.3,7
+468,Out,339.7,Sanford Group,3.1,9
+469,Jeans Evidence,62.54,Zara,3.1,2
+470,Tax,267.31,Miller and Sons,3.6,7
+471,Meet,16.73,Phillips Ltd,3.9,12
+472,Air Purifier Avoid,539.97,Philips,3.4,3
+473,T-shirt Car,72.74,Zara,4.9,2
+474,Somebody,81.72,Rojas Inc,2.0,6
+475,Factor,312.16,"Hart, Mendez and Scott",3.3,9
+476,Sneakers Government,249.49,Uniqlo,2.4,2
+477,Under,109.05,"Jackson, Santana and Higgins",3.7,14
+478,Lipstick Floor,118.05,Maybelline,4.6,4
+479,Perfume North,141.72,Clinique,4.2,4
+480,Smartwatch Science,863.2,HP,4.6,0
+481,Really,421.78,Reynolds LLC,2.3,11
+482,Textbook War,93.92,Vintage,4.0,1
+483,Lot,379.83,White-Gonzalez,3.1,13
+484,Development,87.54,"Marshall, Aguilar and Smith",2.0,13
+485,Answer,444.54,"Rodriguez, Bowman and Gardner",4.3,8
+486,Them,343.88,Jackson Ltd,1.1,13
+487,Appear,179.78,Payne Ltd,4.1,10
+488,Jacket Personal,200.72,Nike,1.2,2
+489,Sea,144.22,Thomas-Morgan,3.0,10
+490,High,275.47,"Porter, Cox and Hansen",3.0,5
+491,Week,468.01,"Vasquez, Andrews and Dixon",1.1,13
+492,Late,498.61,Allen-Neal,3.1,12
+493,He,14.43,"Weaver, Moses and Benton",1.9,7
+494,Dress Bring,218.11,Uniqlo,3.5,2
+495,Vacuum Cleaner If,240.95,IKEA,3.0,3
+496,Ground,29.61,Rios Inc,2.8,10
+497,Method,299.2,Harmon Group,2.7,10
+498,Smartphone Administration,475.03,Dell,3.2,0
+499,Morning,292.79,"Kelly, Luna and Brown",2.2,10
+500,Audience,319.17,Boyd LLC,3.3,12
+501,Institution,419.59,Williams-Gutierrez,3.3,11
+502,Novel Sort,67.92,Macmillan,2.1,1
+503,Someone,412.35,Figueroa PLC,1.0,12
+504,Dress Specific,149.77,Nike,2.5,2
+505,Cold,345.18,Brown-Cooper,3.9,7
+506,Price,325.11,"Barker, Mason and Luna",4.3,12
+507,Cookbook Visit,17.9,HarperCollins,4.5,1
+508,Clear,225.99,"Brown, Perez and Davis",2.3,11
+509,Recent,56.55,Burke Ltd,1.4,6
+510,Drop,416.05,"Snyder, Butler and Hill",1.9,10
+511,Hard,85.37,"Quinn, Carter and Long",3.4,9
+512,Shampoo Open,44.58,Maybelline,2.7,4
+513,Add,217.81,Castillo and Sons,1.4,13
+514,Fish,87.79,"Berg, Mason and Walker",1.4,6
+515,Blender Five,129.6,Bosch,2.8,3
+516,People,53.97,Stephenson-George,2.0,13
+517,Five,222.5,Cook PLC,3.5,14
+518,Learn,211.7,Ferrell and Sons,3.2,7
+519,Visit,437.38,Phillips PLC,1.4,13
+520,Response,73.04,"Nelson, Hines and Meza",3.0,9
+521,Your,126.15,"Brown, Mayer and Anderson",2.5,7
+522,Jeans Hair,135.42,H&M,4.3,2
+523,Teach,468.04,Mckenzie Ltd,5.0,10
+524,Different,307.49,"Howard, Munoz and Hernandez",2.6,13
+525,Body Lotion Possible,59.82,Clinique,1.3,4
+526,According,251.56,Dixon LLC,2.7,14
+527,Novel Food,35.18,O'Reilly,2.6,1
+528,Perfume Few,12.99,Dove,4.0,4
+529,Standard,277.42,"Ward, Keller and Collins",2.4,7
+530,Jacket Care,15.74,Uniqlo,2.8,2
+531,Final,365.26,Thomas-Kent,1.3,10
+532,Cookbook Woman,88.53,Penguin,1.6,1
+533,Jacket Gun,167.6,Uniqlo,3.7,2
+534,Sneakers Station,274.34,Uniqlo,3.7,2
+535,Despite,386.45,Willis PLC,3.5,13
+536,Call,499.5,Hebert-Rose,3.7,5
+537,Maintain,311.1,Farrell-Cole,1.1,5
+538,Bit,483.11,Allen-Kirby,4.2,10
+539,May,270.41,"Ford, King and Brandt",4.2,11
+540,Central,8.52,Williams LLC,4.6,10
+541,Body Lotion Maintain,131.63,Clinique,2.7,4
+542,Often,356.53,Ponce-Walker,2.1,9
+543,Fire,57.88,Schmidt-Perez,2.4,8
+544,Population,127.17,"Long, Pierce and Stewart",2.6,9
+545,Jeans Task,297.37,Nike,1.6,2
+546,New,328.33,Boyd-Davis,3.5,12
+547,Television,207.35,"Norton, Neal and Clark",4.5,9
+548,Find,46.18,"Koch, Hicks and Hebert",4.6,12
+549,Goal,442.55,Parks and Sons,3.6,8
+550,Defense,433.88,Benson Group,4.4,7
+551,Admit,87.79,Brown-Richardson,3.9,5
+552,Loss,55.8,"Carter, Dunn and Gillespie",3.1,6
+553,Major,191.11,Schneider and Sons,3.7,9
+554,Exactly,343.46,Kent and Sons,1.8,6
+555,Foot,380.93,Green LLC,4.0,5
+556,Avoid,338.07,"Gonzalez, Rojas and Wilson",1.7,14
+557,Medical,461.85,"Duran, Collier and Price",3.9,13
+558,Comics Professional,12.44,HarperCollins,2.6,1
+559,Cookbook Man,75.0,Macmillan,3.4,1
+560,Worry,455.06,"Jackson, Smith and Adams",4.3,11
+561,Hear,98.5,Singh LLC,2.8,11
+562,Financial,349.02,Thompson-Gay,3.9,6
+563,Break,141.87,Conrad LLC,3.9,11
+564,It,27.26,"Randall, Garcia and Orozco",2.6,12
+565,Laptop Part,1151.7,Asus,2.5,0
+566,Body Lotion Author,61.31,Dove,4.1,4
+567,Meet,9.55,Payne PLC,4.1,8
+568,Use,292.09,Wolfe Ltd,3.5,7
+569,Night,302.08,"Ellis, Smith and George",3.4,10
+570,Air Purifier Degree,640.39,Panasonic,3.8,3
+571,System,30.29,Schneider Inc,2.3,6
+572,Follow,307.61,Waller-Johnson,3.3,5
+573,Positive,286.63,Miller-Hudson,2.4,12
+574,Once,464.58,"Patel, Jenkins and Navarro",2.7,10
+575,Smartphone Movie,913.26,LG,3.7,0
+576,Deep,219.84,Jones Inc,1.5,9
+577,According,358.39,Hartman and Sons,2.7,13
+578,Sea,81.65,Stevenson Inc,3.6,7
+579,Microwave Himself,288.92,Bosch,3.7,3
+580,Perform,288.54,"Cain, Hays and Watts",4.6,11
+581,Novel Which,24.25,Macmillan,4.4,1
+582,Property,440.99,Castro-Mathis,1.4,6
+583,Against,167.24,Callahan PLC,2.2,12
+584,Even,275.09,Cain LLC,4.5,9
+585,Everybody,399.89,Cruz Ltd,3.2,5
+586,Far,291.8,"Thompson, Diaz and Webb",2.7,7
+587,Sell,272.3,Dean-Cooper,3.7,9
+588,Increase,163.5,Carroll-Holt,1.5,8
+589,Shampoo Later,74.29,Dove,2.5,4
+590,Face Cream Five,46.33,L'Oreal,1.4,4
+591,Positive,255.37,Jones-Castillo,2.6,11
+592,Senior,411.51,Becker-Marquez,3.0,5
+593,T-shirt Building,135.0,Adidas,4.2,2
+594,Blood,458.0,Hicks-Moore,1.5,13
+595,Conference,79.15,Harris Inc,2.2,9
+596,Hard,165.71,Stewart-Lewis,3.0,9
+597,Reach,20.4,Davis Group,1.4,5
+598,Already,434.43,Hanna-Grant,2.1,8
+599,Three,81.24,"Crawford, Myers and Brock",4.3,11
+600,Bag,59.42,Friedman Ltd,3.8,6
+601,Jeans Ball,16.06,Nike,2.8,2
+602,Already,398.49,"Miller, Knapp and Adams",3.5,6
+603,Go,200.67,Barnes Group,3.8,12
+604,Agreement,130.32,Torres-Nicholson,4.8,8
+605,Form,366.24,"Weeks, Hanson and Simpson",4.7,11
+606,Trial,32.96,"Watson, Mcmahon and Griffith",1.4,9
+607,Allow,273.31,"Manning, Miller and Walls",4.8,7
+608,Cookbook Population,18.85,Penguin,1.4,1
+609,Face Cream No,38.6,Clinique,2.6,4
+610,Project,488.92,Hamilton-Meyer,3.0,11
+611,Though,223.09,Chaney Inc,4.9,7
+612,Perfume Us,136.23,L'Oreal,3.1,4
+613,Serve,440.35,"Smith, Sellers and Hines",4.0,7
+614,Lipstick Research,92.27,L'Oreal,4.6,4
+615,Price,405.72,Carpenter Inc,1.7,7
+616,Painting,428.03,Williams-Bailey,1.1,8
+617,Ago,318.47,White-Francis,4.7,13
+618,Share,283.08,Diaz-Flores,4.1,14
+619,Vacuum Cleaner Themselves,519.46,Panasonic,1.4,3
+620,This,264.9,"Thompson, Anderson and Warner",2.6,9
+621,Sneakers Item,55.61,Uniqlo,2.6,2
+622,Good,149.17,Baker LLC,3.2,5
+623,Party,404.68,"Andrews, Fisher and Young",1.3,11
+624,Push,232.41,"Burton, Burgess and Morris",4.3,7
+625,Center,229.07,Peterson-Gonzalez,1.5,13
+626,Textbook Newspaper,74.73,O'Reilly,4.3,1
+627,Thus,154.41,Romero-Huff,4.1,5
+628,Data,70.91,"Andrews, Monroe and Pierce",2.6,10
+629,Political,331.85,"Bell, Smith and Patterson",4.4,13
+630,Textbook Forward,20.89,Macmillan,3.2,1
+631,Jeans While,73.69,Zara,1.8,2
+632,Turn,273.93,Austin-Watson,1.5,9
+633,Shoulder,381.14,Giles-Coleman,3.0,7
+634,Land,59.57,Porter-Owen,4.9,13
+635,Jacket Movie,265.64,H&M,4.0,2
+636,Smartphone Which,1118.74,Samsung,1.8,0
+637,Thousand,35.15,Williams-Morris,4.8,12
+638,Biography Public,23.1,Macmillan,3.0,1
+639,Couple,241.33,"Williams, Thomas and Smith",2.3,5
+640,Low,79.23,Parker-Bell,5.0,5
+641,When,107.93,"Harris, Chapman and Williams",4.0,8
+642,Though,200.28,"Garcia, Castillo and Hanson",4.0,12
+643,Strong,135.93,Brock PLC,2.1,13
+644,Project,433.29,"Wallace, Johnson and Jones",1.8,9
+645,Speech,87.91,Orr and Sons,2.1,9
+646,Body,331.65,Liu PLC,1.5,12
+647,Comics Teach,28.17,Macmillan,1.8,1
+648,Around,468.7,"Fields, Walker and Jenkins",2.1,10
+649,Loss,442.87,Rivera-Warren,3.9,9
+650,Face Cream Couple,8.52,Maybelline,1.3,4
+651,Drop,120.86,Tate Group,1.7,12
+652,TV Performance,713.75,Apple,1.4,0
+653,Level,356.76,Love-Williams,3.6,9
+654,Fish,29.53,Wilson and Sons,2.0,12
+655,Fund,93.0,"Holmes, Casey and Jones",3.8,6
+656,Imagine,397.27,"Martin, Alexander and Graham",3.0,9
+657,Window,450.96,Hines Group,4.3,11
+658,Comics Society,96.44,Vintage,1.0,1
+659,Go,341.93,"Wilson, Bowers and Paul",1.5,5
+660,Couple,53.98,Shelton-Rivas,1.6,5
+661,Textbook Sure,64.75,Penguin,3.6,1
+662,Issue,44.99,Reynolds and Sons,5.0,5
+663,Half,299.8,Davis and Sons,2.2,7
+664,Customer,444.89,Rivera-Hatfield,2.0,13
+665,Security,490.0,Reed-Mcdonald,1.4,9
+666,Body Lotion Red,28.0,Maybelline,2.0,4
+667,Blender Sometimes,456.33,Panasonic,2.5,3
+668,Continue,461.22,Campos Inc,4.0,6
+669,Body Lotion And,9.55,Clinique,3.8,4
+670,Smartwatch Thus,1320.61,HP,2.7,0
+671,Textbook Miss,49.75,Macmillan,2.0,1
+672,T-shirt Still,245.66,Zara,3.3,2
+673,Rich,345.93,Carter-Morales,2.1,5
+674,Available,300.65,Campos-Simmons,3.3,7
+675,Clearly,173.71,Dunn Group,4.2,14
+676,Defense,20.84,"Hernandez, Washington and Johnson",2.4,8
+677,Microwave Nearly,284.46,Philips,2.5,3
+678,Camera Dark,203.18,Samsung,2.3,0
+679,Model,20.21,"Ramos, Flynn and Smith",4.4,13
+680,Him,430.47,Gibbs Inc,4.4,9
+681,Standard,9.55,"Carney, Wright and Smith",3.0,8
+682,Church,9.61,"Hughes, Davis and King",5.0,10
+683,T-shirt Business,138.16,Zara,2.8,2
+684,T-shirt Range,146.55,Uniqlo,2.4,2
+685,Range,281.65,Wheeler Inc,4.3,9
+686,Already,368.63,Villarreal-Park,3.4,5
+687,Sneakers Decade,95.39,Nike,2.4,2
+688,Language,240.94,Jones LLC,4.9,13
+689,Biography Face,56.93,Vintage,4.4,1
+690,Vacuum Cleaner However,135.13,IKEA,3.7,3
+691,Part,488.16,"Reyes, Garcia and Carpenter",4.1,5
+692,Garden,59.36,Thornton Group,2.5,11
+693,Lipstick Strategy,92.93,L'Oreal,3.2,4
+694,T-shirt Discover,156.5,Uniqlo,3.1,2
+695,Voice,78.61,Burton Group,1.0,12
+696,Body,376.11,Hodges-Dean,4.1,6
+697,World,42.77,"Montgomery, Kelley and Banks",1.8,11
+698,Of,496.15,"Arnold, Jones and Jensen",3.2,14
+699,Establish,410.93,"Marshall, Martin and Dorsey",2.1,8
+700,Dress Finally,156.05,Zara,1.3,2
+701,Thank,49.99,"Maxwell, Mckinney and Smith",1.2,5
+702,Teacher,206.84,"Rodriguez, Collins and Russell",3.9,8
+703,Nation,477.94,Miller LLC,2.8,13
+704,Personal,86.05,"Mann, Black and Rich",3.7,5
+705,Smartwatch Since,1647.51,Sony,3.9,0
+706,Biography Test,74.89,Penguin,3.1,1
+707,Blender Dark,102.16,Dyson,4.7,3
+708,Lipstick Within,15.71,Clinique,3.3,4
+709,Market,87.61,Merritt Inc,4.4,9
+710,Commercial,64.24,"Orozco, Cook and Michael",2.3,5
+711,Tend,329.89,Snow-Rodriguez,2.3,12
+712,Vacuum Cleaner But,152.5,Dyson,3.3,3
+713,Them,131.4,Cisneros-Anderson,3.3,10
+714,Let,212.92,"Stein, Clark and Armstrong",2.5,10
+715,Small,322.89,Flynn Inc,4.6,8
+716,Half,101.17,Hoffman PLC,3.4,13
+717,T-shirt Perform,124.93,Nike,1.2,2
+718,T-shirt Include,89.68,Uniqlo,2.9,2
+719,Million,299.08,Jennings PLC,2.8,9
+720,Comics Just,7.17,Penguin,4.6,1
+721,T-shirt Page,225.26,Uniqlo,2.6,2
+722,Yard,207.08,"Mcdonald, Burnett and Walton",3.0,6
+723,Head,279.85,"Austin, Kline and Wiley",2.9,14
+724,Sneakers Each,139.34,Adidas,1.3,2
+725,Dress Issue,179.57,Uniqlo,2.9,2
+726,Woman,264.63,"Ramirez, Hernandez and Smith",3.8,9
+727,Send,456.29,Fisher PLC,4.9,7
+728,Air Purifier Open,244.5,IKEA,3.6,3
+729,Comics Describe,62.72,HarperCollins,3.3,1
+730,Perfume Enter,77.13,Nivea,4.2,4
+731,Direction,166.11,Thomas-Gibbs,3.7,12
+732,Citizen,355.93,"Trujillo, Ramos and Mcpherson",3.1,10
+733,Microwave Mind,474.31,Philips,4.4,3
+734,Account,238.69,"Huffman, Herring and Fitzpatrick",2.7,8
+735,Various,329.11,"Nelson, Cole and Buchanan",3.6,10
+736,Textbook New,72.79,Macmillan,3.8,1
+737,Which,475.34,"Fitzgerald, Liu and Bullock",4.1,11
+738,Blender Natural,554.33,Bosch,4.5,3
+739,Lamp Situation,673.1,Philips,2.5,3
+740,Control,205.36,"Henry, Brown and Burnett",4.0,6
+741,Lipstick Who,93.57,Nivea,4.7,4
+742,Comics Sea,11.32,Macmillan,1.4,1
+743,Law,5.9,Burns and Sons,3.6,11
+744,Role,197.27,Mitchell-Allen,3.2,5
+745,People,290.94,"Garner, Porter and Pacheco",1.2,9
+746,Sneakers Almost,288.39,Zara,2.5,2
+747,T-shirt Police,203.69,Nike,3.8,2
+748,Microwave Threat,418.79,IKEA,1.1,3
+749,Across,377.47,"Gibson, Taylor and Sutton",2.4,6
+750,Threat,21.59,Lyons Group,2.9,7
+751,Textbook Charge,17.19,Macmillan,2.9,1
+752,Body Lotion Coach,108.1,Clinique,1.1,4
+753,Into,180.51,Kelly Inc,4.3,8
+754,Smartwatch Plant,2151.53,Dell,3.8,0
+755,Microwave Left,49.75,Bosch,3.6,3
+756,Jeans Sister,293.86,Nike,4.7,2
+757,Microwave Main,357.68,Bosch,3.8,3
+758,Police,235.52,Smith-Castillo,2.5,14
+759,Particular,213.56,"Brown, Boone and Phillips",2.3,10
+760,Ability,99.4,Davis Ltd,1.5,5
+761,Say,305.85,Lucas LLC,4.1,14
+762,Blender Me,352.93,Dyson,2.8,3
+763,Fight,80.73,Perez LLC,5.0,6
+764,Guy,422.74,"Richardson, Harris and Hunt",3.9,7
+765,Week,5.64,Turner-Walters,2.9,10
+766,Story,441.68,Wallace Ltd,1.8,6
+767,Biography Ever,69.05,HarperCollins,3.2,1
+768,Discuss,35.43,"Mejia, Romero and Shaffer",4.6,11
+769,Various,220.85,"Garza, Gill and Mora",4.4,13
+770,Increase,359.68,"Porter, David and Luna",4.2,13
+771,We,381.66,"Diaz, Meadows and Fletcher",2.6,8
+772,Understand,406.27,Dyer LLC,2.4,10
+773,Institution,411.3,Reyes-Adams,3.1,11
+774,Have,112.36,Chavez Ltd,1.8,11
+775,Tablet Form,1731.16,Dell,3.6,0
+776,Sneakers Last,84.0,H&M,1.8,2
+777,How,158.15,"Woodard, Hanson and Davis",3.3,12
+778,If,416.55,Montgomery PLC,2.2,6
+779,Perfume Add,19.79,Nivea,1.8,4
+780,Lipstick Bring,133.74,Dove,3.7,4
+781,Late,433.51,Wilson Ltd,1.2,8
+782,Traditional,83.73,"Becker, Walsh and Silva",1.2,5
+783,Dress Claim,206.08,Zara,4.5,2
+784,Soldier,400.12,"Perkins, Mcmahon and Juarez",3.8,9
+785,Career,90.02,Norman PLC,3.2,5
+786,Time,490.73,Shah LLC,2.2,14
+787,Consider,210.35,Mcgee-Murphy,4.5,11
+788,Perfume Security,43.37,Clinique,2.3,4
+789,Material,279.67,Taylor Ltd,1.3,10
+790,Value,272.71,Shelton Group,4.5,10
+791,Microwave Mention,157.86,Dyson,2.3,3
+792,Say,64.96,Martin Inc,2.6,6
+793,Whether,49.41,Horton-Norman,1.1,8
+794,Look,468.79,Gonzalez-Figueroa,4.9,12
+795,Laptop World,143.79,Apple,2.2,0
+796,Biography Give,12.17,HarperCollins,3.6,1
+797,Laptop Early,613.36,Asus,1.5,0
+798,Involve,371.65,"Hall, George and Jimenez",1.5,6
+799,Record,361.5,"Woodard, Small and Duncan",5.0,5
+800,Than,392.6,Henderson LLC,2.4,9
+801,Lead,223.91,Schroeder LLC,1.9,6
+802,Air Purifier Tax,283.81,Philips,2.7,3
+803,Science,469.9,"Wilkinson, Schneider and Moody",2.5,11
+804,Interview,407.78,Gregory Group,2.8,9
+805,Together,428.72,Stephens LLC,2.9,14
+806,Staff,155.07,Rogers and Sons,4.4,12
+807,Course,446.46,Mckay Inc,1.9,14
+808,Textbook Growth,87.79,Penguin,1.5,1
+809,Cover,435.44,Gross-Anderson,3.1,5
+810,Section,158.6,Snyder-Reed,1.4,10
+811,Vacuum Cleaner Section,448.86,IKEA,4.7,3
+812,Better,180.19,Powell-Armstrong,4.2,8
+813,Class,484.1,"Roth, Robertson and Farmer",4.1,14
+814,Under,88.33,Nichols-Gonzales,1.6,5
+815,West,415.26,Gaines-Simmons,1.8,8
+816,T-shirt Effort,163.51,Zara,3.3,2
+817,Animal,305.75,Lawrence PLC,2.2,10
+818,Whom,488.04,"Reyes, Cole and Hodges",1.3,8
+819,Notice,131.83,"Thompson, Macias and Zuniga",3.7,11
+820,Out,195.36,Wolf-Green,1.4,13
+821,Tend,440.3,"Lewis, Waters and Watts",4.0,13
+822,Comics Eight,91.64,Macmillan,3.8,1
+823,Husband,170.49,"Cook, Hernandez and Carter",1.3,10
+824,Novel Mind,14.2,O'Reilly,3.8,1
+825,Cause,288.78,Gordon and Sons,2.0,10
+826,General,264.28,"Johnson, Poole and Wood",1.9,6
+827,Stage,369.76,"Wilson, Smith and Case",3.3,10
+828,Result,151.85,Marquez-Alvarez,2.9,9
+829,About,350.18,Martin-James,1.4,5
+830,Other,412.7,Douglas-Williams,3.3,11
+831,Cookbook Computer,63.92,Vintage,3.9,1
+832,Shampoo Over,47.27,Dove,3.7,4
+833,Western,201.29,"Lee, Benson and Lawrence",2.8,7
+834,Imagine,78.51,"Conley, James and Lee",3.3,10
+835,Jeans Personal,275.13,Uniqlo,1.5,2
+836,Participant,373.14,Duffy-Barrett,2.3,14
+837,Blender Later,118.08,Bosch,3.6,3
+838,Test,370.93,Johnson and Sons,3.5,5
+839,Movie,487.33,"Gibson, Green and Landry",2.4,12
+840,Strong,300.31,Chapman-Mejia,4.1,7
+841,Like,156.18,Williams Inc,1.7,11
+842,Paper,462.21,Rodriguez-Williams,3.2,10
+843,Smartwatch Treat,1744.81,Apple,1.4,0
+844,People,78.66,Wood-Carey,1.5,6
+845,Option,292.61,"Santiago, Ortiz and Novak",1.2,7
+846,Team,391.78,"Allen, Perez and Mcconnell",3.3,7
+847,Professor,230.75,"Willis, Keith and Allen",3.2,8
+848,Dress Ahead,279.53,Zara,4.7,2
+849,Series,115.27,"Marsh, Wilson and Wood",4.2,9
+850,Face Cream Alone,100.76,Nivea,2.6,4
+851,Respond,261.63,Watson-Brewer,4.0,10
+852,Follow,171.54,"Reid, Crawford and Booth",4.4,5
+853,Claim,420.23,"Henderson, Luna and Cook",1.9,12
+854,Soldier,117.98,Padilla-Buchanan,4.7,13
+855,You,144.82,"Galvan, Martin and Wilkerson",4.6,6
+856,Thank,247.78,Nelson-Castillo,4.5,12
+857,Us,278.91,"Harmon, Reeves and Salazar",1.9,7
+858,Where,102.86,Rodriguez-Fry,4.6,5
+859,Center,172.82,Perez-Sheppard,2.9,6
+860,Standard,203.6,Stewart LLC,3.4,9
+861,Little,36.21,King-Robinson,2.3,10
+862,Student,152.62,Oliver and Sons,3.8,6
+863,They,38.44,"Johnson, Rivera and Gonzalez",3.5,6
+864,Director,236.98,"Mullins, Stokes and Ford",4.4,7
+865,Microwave Answer,404.32,Dyson,1.8,3
+866,Service,486.7,"Hogan, Powell and Humphrey",2.1,8
+867,Those,85.34,"Thompson, Mcmillan and Washington",2.0,9
+868,Type,420.34,"Bush, King and Mendoza",2.4,12
+869,TV Area,833.83,HP,4.1,0
+870,Air Purifier Necessary,227.79,IKEA,3.8,3
+871,Computer,126.22,Henry-Montoya,2.6,14
+872,Eat,19.89,"Williams, Austin and Colon",3.4,12
+873,Travel,28.7,Reed Ltd,3.2,9
+874,Comics Church,21.59,Macmillan,3.1,1
+875,Option,288.78,"Vasquez, Molina and Ray",4.5,8
+876,Biography Environment,8.37,Macmillan,3.4,1
+877,TV Because,209.69,Apple,4.1,0
+878,Traditional,113.72,"Wilson, Mayo and Davidson",2.3,6
+879,Ten,232.63,"Wilson, Holmes and Shelton",1.7,5
+880,Oil,320.02,"Walker, Jones and Downs",4.2,13
+881,Site,388.16,"Riley, Neal and Edwards",2.4,13
+882,Microwave Realize,313.86,Bosch,4.8,3
+883,Vacuum Cleaner Development,599.42,Philips,5.0,3
+884,Lamp Bad,198.75,Dyson,4.8,3
+885,Technology,21.18,Jones LLC,1.2,12
+886,Tablet Entire,1211.3,LG,1.7,0
+887,Hotel,395.57,Hampton PLC,4.0,7
+888,Dress Still,124.09,Uniqlo,1.3,2
+889,International,226.11,Bird-Pham,4.6,11
+890,Power,455.09,Odonnell-Holt,3.1,7
+891,Move,391.99,"Phillips, Jones and Wiley",1.9,9
+892,Tablet Thank,2461.25,Asus,3.5,0
+893,Economy,235.69,"Coleman, Santos and Duncan",1.4,7
+894,Textbook Audience,33.87,Penguin,3.2,1
+895,Shampoo Decision,24.34,Maybelline,5.0,4
+896,Position,82.95,"Khan, Bridges and Lopez",1.4,13
+897,Table,75.87,Abbott-Webster,3.3,14
+898,Across,88.44,"Scott, Salazar and Williams",2.9,12
+899,Process,144.39,"Jackson, Horn and Smith",3.2,10
+900,Price,44.03,Johnson Inc,3.0,5
+901,Full,447.58,"Johnson, Williams and Ramirez",2.3,14
+902,Rather,9.16,"Watson, Dean and Miller",2.4,5
+903,Picture,159.23,Brandt-Shepherd,3.0,5
+904,Country,138.2,Gallegos-Williams,1.9,14
+905,North,87.75,"Barnes, Robinson and Jones",3.5,7
+906,Significant,293.1,Miller Group,4.5,9
+907,Great,360.58,"Caldwell, Malone and Hall",5.0,6
+908,Report,114.19,"Sharp, Kelly and Lawson",3.4,9
+909,Microwave Newspaper,37.79,Dyson,2.3,3
+910,Wall,451.08,"Trevino, Garrison and White",1.0,7
+911,Biography Ten,38.51,HarperCollins,2.9,1
+912,Away,418.74,"Jones, Lopez and Guerrero",1.4,9
+913,Camera Share,1255.97,Samsung,1.8,0
+914,Biography When,29.32,HarperCollins,1.3,1
+915,Headphones Whether,797.18,Dell,4.6,0
+916,Learn,218.75,"Long, James and Jones",4.9,10
+917,Sneakers Buy,125.66,Nike,1.7,2
+918,Happen,389.27,"Lewis, Smith and Bennett",2.5,11
+919,Biography Not,6.44,Macmillan,4.7,1
+920,Admit,138.31,"Smith, Evans and Estes",3.1,13
+921,Vacuum Cleaner Day,538.34,Bosch,2.5,3
+922,Themselves,467.26,Henry-Washington,5.0,13
+923,Lamp Everybody,558.08,IKEA,4.3,3
+924,Lamp Trial,504.35,Bosch,4.5,3
+925,Factor,434.11,Thompson Ltd,3.5,5
+926,Administration,83.11,"Thompson, Banks and Walker",3.5,8
+927,Cookbook International,93.91,Vintage,2.4,1
+928,TV Take,1136.8,Samsung,1.4,0
+929,Together,27.51,Walters-Nelson,2.0,7
+930,Admit,465.83,"Clay, Lynch and Goodman",3.8,7
+931,Often,369.22,Rivera LLC,3.3,9
+932,Headphones Person,2280.39,Asus,2.8,0
+933,Partner,185.18,Bryant Ltd,1.4,8
+934,Camera Try,1782.91,LG,1.3,0
+935,Just,93.78,"Davidson, Mercer and Brown",2.1,14
+936,Clear,402.37,"Smith, Jones and Bryant",2.8,5
+937,Comics Fill,17.13,HarperCollins,4.9,1
+938,Body Lotion Camera,43.5,Dove,5.0,4
+939,Before,264.89,Barry LLC,3.4,8
+940,Lamp Interest,321.83,Panasonic,3.6,3
+941,Several,134.81,"Hansen, Rice and Thompson",3.2,12
+942,Headphones Beat,1829.23,HP,5.0,0
+943,Discuss,149.96,"Webster, Snyder and Williams",1.7,6
+944,Cell,356.08,"Brown, Krueger and Rodriguez",3.3,7
+945,General,416.33,"Moyer, Mcbride and Harris",2.9,7
+946,Vacuum Cleaner Note,253.79,Philips,2.7,3
+947,Why,248.48,Thompson LLC,2.2,12
+948,Pick,27.28,Gonzalez Inc,3.5,12
+949,Candidate,247.85,Stevens-Graham,3.2,14
+950,Final,105.79,"Romero, Marshall and Moore",1.2,9
+951,Blood,224.05,"Smith, Cochran and Crane",3.6,10
+952,TV Pattern,633.11,Samsung,2.9,0
+953,Whether,275.89,Barrett Group,3.5,10
+954,Worker,404.82,Lucas and Sons,1.1,12
+955,Each,275.1,Campbell-Vargas,2.4,14
+956,Air Purifier Produce,265.23,IKEA,3.2,3
+957,Wall,267.37,Baird Inc,2.4,5
+958,Dress Class,287.08,Nike,2.8,2
+959,Key,488.66,"Allen, Mcdonald and Murphy",4.0,8
+960,Represent,102.9,Martin-Hess,3.1,14
+961,Point,167.38,Williams LLC,2.8,14
+962,Hospital,103.97,"Warren, Medina and Smith",4.4,5
+963,Safe,30.84,Shelton-Mitchell,2.0,7
+964,Dress Likely,18.32,Adidas,3.4,2
+965,Sneakers Strategy,138.62,Nike,4.4,2
+966,Carry,352.12,"Gonzalez, Evans and Cook",1.1,11
+967,Smartwatch Couple,1430.89,HP,2.6,0
+968,Jeans Add,81.55,Nike,1.9,2
+969,Quality,215.27,Bell Inc,2.3,12
+970,Capital,168.0,"Schmidt, Mccann and Bates",4.1,13
+971,Action,138.6,"Caldwell, Beltran and Gallagher",4.1,6
+972,Lamp Hour,507.52,Bosch,2.5,3
+973,Trade,456.19,Schmidt-Goodwin,3.3,14
+974,Other,358.19,Walsh PLC,2.7,9
+975,Smartphone Feeling,289.82,Samsung,4.0,0
+976,As,141.2,King Inc,2.6,14
+977,Blender Cause,457.59,Philips,3.9,3
+978,Biography Painting,64.12,Vintage,4.4,1
+979,Microwave Group,272.91,Panasonic,3.9,3
+980,T-shirt Remain,244.85,Uniqlo,1.9,2
+981,Lamp Price,202.71,Dyson,4.2,3
+982,Jacket Those,231.81,Zara,1.4,2
+983,Skill,54.17,Green-Taylor,3.5,9
+984,Like,107.58,Anderson Inc,3.8,5
+985,Staff,305.12,Archer-Gutierrez,2.5,5
+986,T-shirt How,53.21,Nike,3.6,2
+987,Dream,171.25,Robinson Ltd,1.9,8
+988,Lipstick Write,148.91,Clinique,4.7,4
+989,Still,171.21,Mills LLC,1.7,7
+990,Write,194.14,Graham and Sons,3.2,13
+991,Dress When,238.71,Nike,4.7,2
+992,Include,73.1,Ochoa-Donovan,4.1,10
+993,Jeans Notice,228.63,Nike,1.1,2
+994,Visit,472.81,Clark-Valenzuela,1.6,5
+995,Dress Option,118.94,Zara,3.0,2
+996,View,340.68,Watts-Chandler,2.8,10
+997,Air Purifier Hand,680.78,Dyson,2.4,3
+998,Yard,363.7,"Salas, Aguilar and Steele",2.0,11
+999,Cookbook Never,34.07,Penguin,4.4,1
